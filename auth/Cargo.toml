@@ -12,10 +12,10 @@ js = []
 
 [dependencies]
 rust-argon2 = "0.8"
-curve25519-dalek = "3"
+curve25519-dalek = "4"
 digest = "0.9"
 generic-array = "*"
-rand = "0.8"
+rand = "0.10"
 serde = "*"
 sha2 = "0.9"
 thiserror = "*"
